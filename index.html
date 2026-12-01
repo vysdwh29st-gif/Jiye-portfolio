@@ -310,6 +310,52 @@
       border-color: var(--cream-card);
     }
 
+    .nameplate {
+      margin-bottom: 18px;
+    }
+
+    .nameplate-en-row {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      position: relative;
+      padding-bottom: 6px;
+    }
+
+    .nameplate-en {
+      font-size: clamp(2.3rem, 4.4vw, 3.1rem);
+      font-weight: 800;
+      letter-spacing: -0.04em;
+      line-height: 1;
+      color: var(--cream-card);
+    }
+
+    .nameplate-spark {
+      width: 24px;
+      height: 24px;
+      color: #A8B8D0;
+      flex-shrink: 0;
+    }
+
+    .nameplate-swoosh {
+      display: block;
+      width: 118px;
+      height: 8px;
+      border-radius: 999px;
+      background: rgba(168, 184, 208, 0.28);
+      transform: rotate(-1.5deg);
+      margin-top: -4px;
+      margin-bottom: 10px;
+    }
+
+    .nameplate-ko {
+      display: block;
+      font-size: 0.96rem;
+      font-weight: 600;
+      letter-spacing: 0.36em;
+      color: #DCE2EC;
+    }
+
     .hero-eyebrow {
       display: inline-block;
       padding: 5px 12px;
@@ -849,6 +895,16 @@
         <div class="hero-card">
           <div class="hero-left">
             <span class="hero-eyebrow">ACCOUNTING PORTFOLIO</span>
+            <div class="nameplate">
+              <div class="nameplate-en-row">
+                <span class="nameplate-en">Jiye</span>
+                <svg class="nameplate-spark" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path d="M12 2V22M2 12H22M4.93 4.93L19.07 19.07M19.07 4.93L4.93 19.07" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <span class="nameplate-swoosh" aria-hidden="true"></span>
+              <span class="nameplate-ko">유 지 예</span>
+            </div>
             <h1 class="hero-title">숫자에 담긴<br />의미를 읽는<br />유지예입니다.</h1>
             <p class="hero-desc">
               회계에 대한 관심을 바탕으로 배우고 경험한 내용을 차근차근 쌓아가고 있습니다. 정확한 이해와 꾸준한 학습을 통해 회계 전문가로 성장하고자 합니다.
