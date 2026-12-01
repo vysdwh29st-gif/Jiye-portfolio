@@ -382,6 +382,65 @@
       max-width: 540px;
     }
 
+    .hero-skill-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 20px;
+    }
+
+    .hero-skill-pill {
+      padding: 4px 10px;
+      border-radius: 4px;
+      border: 1px solid rgba(255, 253, 248, 0.24);
+      background-color: rgba(255, 253, 248, 0.06);
+      color: #CBD5E1;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+    }
+
+    .hero-career-list {
+      border-top: 1px solid rgba(255, 253, 248, 0.16);
+      margin-bottom: 22px;
+    }
+
+    .hero-career-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 12px 0;
+      border-bottom: 1px solid rgba(255, 253, 248, 0.16);
+    }
+
+    .hero-career-item:hover .hero-career-title {
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    .hero-career-title {
+      display: block;
+      font-size: 0.94rem;
+      font-weight: 700;
+      color: var(--cream-card);
+      margin-bottom: 2px;
+    }
+
+    .hero-career-sub {
+      display: block;
+      font-size: 0.8rem;
+      color: #94A3B8;
+    }
+
+    .hero-career-tag {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #CBD5E1;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
     .hero-actions {
       display: flex;
       flex-wrap: wrap;
@@ -911,6 +970,27 @@
             <p class="hero-desc">
               회계에 대한 관심을 바탕으로 배우고 경험한 내용을 차근차근 쌓아가고 있습니다. 정확한 이해와 꾸준한 학습을 통해 회계 전문가로 성장하고자 합니다.
             </p>
+            <div class="hero-skill-pills">
+              <span class="hero-skill-pill">ACCOUNTING</span>
+              <span class="hero-skill-pill">PYTHON</span>
+              <span class="hero-skill-pill">SQL</span>
+            </div>
+            <div class="hero-career-list">
+              <a href="#projects" class="hero-career-item">
+                <div>
+                  <span class="hero-career-title">합병 주석사례 조사</span>
+                  <span class="hero-career-sub">연결재무제표 사업결합 회계처리 분석</span>
+                </div>
+                <span class="hero-career-tag">공시 분석 ↗</span>
+              </a>
+              <a href="#projects" class="hero-career-item">
+                <div>
+                  <span class="hero-career-title">경영정보론 수업 조별 발표</span>
+                  <span class="hero-career-sub">블록체인 기술의 기업 활용 사례 분석</span>
+                </div>
+                <span class="hero-career-tag">팀 프로젝트 ↗</span>
+              </a>
+            </div>
             <div class="hero-actions">
               <a href="#projects" class="btn-primary">프로젝트 보기</a>
               <a href="#contact" class="btn-secondary">연락처 확인</a>
@@ -1029,28 +1109,6 @@
                 <button type="button" class="motion-toggle" id="motionToggleBtn" aria-pressed="false">움직임 멈춤</button>
               </div>
             </div>
-
-            <aside class="profile-summary" aria-label="기본 정보">
-              <p class="profile-summary-title">Profile Summary</p>
-              <ul class="profile-list">
-                <li class="profile-item">
-                  <span class="profile-label">이름</span>
-                  <span class="profile-value">유지예</span>
-                </li>
-                <li class="profile-item">
-                  <span class="profile-label">소속</span>
-                  <span class="profile-value">가톨릭대학교 회계학과</span>
-                </li>
-                <li class="profile-item">
-                  <span class="profile-label">관심 분야</span>
-                  <span class="profile-value">회계</span>
-                </li>
-                <li class="profile-item">
-                  <span class="profile-label">목표 직무</span>
-                  <span class="profile-value">회계사</span>
-                </li>
-              </ul>
-            </aside>
           </div>
         </div>
       </div>
