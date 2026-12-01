@@ -142,12 +142,93 @@
       }
     }
 
+    #top,
     #intro,
     #projects,
     #skills,
     #activities,
     #contact {
       scroll-margin-top: 112px;
+    }
+
+    /* About Section */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 1fr;
+      gap: 36px;
+      align-items: start;
+      background-color: var(--cream-card);
+      border: 1px solid var(--border-line);
+      border-radius: var(--radius-md);
+      padding: 36px 34px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .about-kicker {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: var(--navy-muted);
+      margin-bottom: 10px;
+    }
+
+    .about-headline {
+      font-size: clamp(1.45rem, 2.5vw, 1.95rem);
+      line-height: 1.35;
+      color: var(--navy-deep);
+      letter-spacing: -0.02em;
+      margin-bottom: 20px;
+    }
+
+    .about-headline span {
+      color: var(--accent-slate);
+    }
+
+    .about-paragraphs {
+      display: grid;
+      gap: 14px;
+      font-size: 0.96rem;
+      color: var(--text-sub);
+    }
+
+    .about-paragraphs strong {
+      color: var(--navy-deep);
+      font-weight: 700;
+    }
+
+    .about-meta-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px 20px;
+      padding-top: 8px;
+    }
+
+    .about-meta-item {
+      border-top: 1px solid var(--border-line);
+      padding-top: 14px;
+    }
+
+    .about-meta-label {
+      display: block;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: var(--navy-muted);
+      margin-bottom: 6px;
+    }
+
+    .about-meta-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--navy-deep);
+      margin-bottom: 4px;
+    }
+
+    .about-meta-desc {
+      font-size: 0.86rem;
+      color: var(--text-sub);
+      line-height: 1.5;
     }
 
     /* Hero / Intro */
@@ -679,6 +760,7 @@
         padding: 32px 24px;
       }
 
+      .about-grid,
       .project-grid,
       .two-col {
         grid-template-columns: 1fr;
@@ -724,6 +806,16 @@
         border-bottom: none;
       }
 
+      .about-grid {
+        padding: 26px 20px;
+        gap: 28px;
+      }
+
+      .about-meta-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+
       .activity-logo {
         width: 92px;
         height: 92px;
@@ -734,7 +826,7 @@
 <body>
   <header class="site-header">
     <div class="container header-inner">
-      <a href="#intro" class="brand">
+      <a href="#top" class="brand">
         <span class="brand-badge">JY</span>
         <span>유지예 포트폴리오</span>
       </a>
@@ -752,7 +844,7 @@
   </header>
 
   <main>
-    <section id="intro" class="hero">
+    <section id="top" class="hero">
       <div class="container">
         <div class="hero-card">
           <div class="hero-left">
@@ -901,6 +993,54 @@
                 </li>
               </ul>
             </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="intro" class="section">
+      <div class="container">
+        <div class="about-grid">
+          <div>
+            <span class="about-kicker">01 / ABOUT ME</span>
+            <h2 class="about-headline">
+              숫자에 담긴 <span>의미</span>를 읽고,<br />
+              정확한 근거로 답합니다.
+            </h2>
+            <div class="about-paragraphs">
+              <p>
+                가톨릭대학교 회계학과에서 공부하며 회계사를 목표로 준비하고 있는 유지예입니다. 회계 이론을 단편적으로 암기하기보다 실제 기업의 공시자료와 연결해 이해하는 데 집중해 왔습니다.
+              </p>
+              <p>
+                합병 주석사례 조사에서는 취득자의 연결재무제표 주석을 직접 살피며 사업결합 회계처리의 흐름을 익혔고, <strong>재무빅데이터애널리틱스 수업에서는 Python과 SQL을 실습</strong>하며 데이터로 재무 정보를 다루는 기초를 다졌습니다.
+              </p>
+              <p>
+                또한 2023년부터 2025년까지 중앙 응원단 화랑의 훈련부장을 맡아 훈련을 이끌며 공동체 안에서 책임감을 갖고 소통하는 리더십을 배웠습니다.
+              </p>
+            </div>
+          </div>
+
+          <div class="about-meta-grid">
+            <div class="about-meta-item">
+              <span class="about-meta-label">EDUCATION</span>
+              <p class="about-meta-title">가톨릭대학교</p>
+              <p class="about-meta-desc">회계학과 전공</p>
+            </div>
+            <div class="about-meta-item">
+              <span class="about-meta-label">TARGET</span>
+              <p class="about-meta-title">회계사</p>
+              <p class="about-meta-desc">정확한 이해와 꾸준한 학습</p>
+            </div>
+            <div class="about-meta-item">
+              <span class="about-meta-label">INTEREST</span>
+              <p class="about-meta-title">회계 · 공시 분석</p>
+              <p class="about-meta-desc">사업결합 회계처리 및 기업 사례 조사</p>
+            </div>
+            <div class="about-meta-item">
+              <span class="about-meta-label">EXPERIENCE</span>
+              <p class="about-meta-title">Python · SQL · 리더십</p>
+              <p class="about-meta-desc">재무빅데이터애널리틱스 실습 및 화랑 훈련부장</p>
+            </div>
           </div>
         </div>
       </div>
