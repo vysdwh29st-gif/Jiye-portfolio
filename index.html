@@ -251,7 +251,7 @@
 
     .hero-header-row {
       display: grid;
-      grid-template-columns: auto 1fr;
+      grid-template-columns: 1fr auto;
       gap: 36px;
       align-items: center;
       padding-bottom: 24px;
@@ -260,6 +260,10 @@
 
     .hero-brand-col {
       min-width: 190px;
+      text-align: right;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
     }
 
     .hero-intro-col {
@@ -899,6 +903,11 @@
       .hero-header-row {
         gap: 20px;
       }
+
+      .hero-brand-col {
+        text-align: left;
+        align-items: flex-start;
+      }
     }
 
     @media (max-width: 640px) {
@@ -982,8 +991,14 @@
       <div class="container">
         <div class="hero-card">
           <div class="hero-header-row">
-            <div class="hero-brand-col">
+            <div class="hero-intro-col">
               <span class="hero-eyebrow">ACCOUNTING PORTFOLIO</span>
+              <h1 class="hero-title" style="font-size: clamp(1.45rem, 2.5vw, 1.95rem); margin-bottom: 10px;">숫자에 담긴 의미를 읽는 유지예입니다.</h1>
+              <p class="hero-desc" style="margin-bottom: 0;">
+                회계에 대한 관심을 바탕으로 배우고 경험한 내용을 차근차근 쌓아가고 있습니다. 정확한 이해와 꾸준한 학습을 통해 회계 전문가로 성장하고자 합니다.
+              </p>
+            </div>
+            <div class="hero-brand-col">
               <div class="nameplate" style="margin-bottom: 0;">
                 <div class="nameplate-en-row">
                   <span class="nameplate-en">Jiye</span>
@@ -999,15 +1014,9 @@
                     <path d="M22.5 2C22.7 5.6 23.9 6.8 27.5 7C23.9 7.2 22.7 8.4 22.5 12C22.3 8.4 21.1 7.2 17.5 7C21.1 6.8 22.3 5.6 22.5 2Z" fill="url(#silverSpark)"/>
                   </svg>
                 </div>
-                <span class="nameplate-swoosh" aria-hidden="true"></span>
+                <span class="nameplate-swoosh" aria-hidden="true" style="margin-left: auto;"></span>
                 <span class="nameplate-ko">유 지 예</span>
               </div>
-            </div>
-            <div class="hero-intro-col">
-              <h1 class="hero-title" style="margin-bottom: 10px;">숫자에 담긴 의미를 읽는<br />유지예입니다.</h1>
-              <p class="hero-desc" style="margin-bottom: 0;">
-                회계에 대한 관심을 바탕으로 배우고 경험한 내용을 차근차근 쌓아가고 있습니다. 정확한 이해와 꾸준한 학습을 통해 회계 전문가로 성장하고자 합니다.
-              </p>
             </div>
           </div>
 
