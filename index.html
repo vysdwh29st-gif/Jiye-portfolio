@@ -446,22 +446,35 @@
       max-width: 540px;
     }
 
-    .hero-skill-pills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin-bottom: 20px;
+    .hero-facts {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
     }
 
-    .hero-skill-pill {
-      padding: 4px 10px;
-      border-radius: 4px;
-      border: 1px solid rgba(255, 253, 248, 0.24);
-      background-color: rgba(255, 253, 248, 0.06);
-      color: #CBD5E1;
-      font-size: 0.72rem;
+    .hero-fact {
+      border: 1px solid rgba(255, 253, 248, 0.16);
+      background-color: rgba(255, 253, 248, 0.05);
+      border-radius: 6px;
+      padding: 10px 12px;
+    }
+
+    .hero-fact-label {
+      display: block;
+      font-size: 0.64rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      color: #94A3B8;
+      margin-bottom: 3px;
+    }
+
+    .hero-fact-value {
+      display: block;
+      font-size: 0.86rem;
       font-weight: 600;
-      letter-spacing: 0.06em;
+      color: #E8EDF5;
+      line-height: 1.45;
+      letter-spacing: -0.01em;
     }
 
     .hero-career-list {
@@ -676,6 +689,18 @@
       margin-bottom: 14px;
     }
 
+    .card-question {
+      display: block;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--navy-deep);
+      line-height: 1.5;
+      letter-spacing: -0.01em;
+      padding-left: 12px;
+      border-left: 3px solid var(--navy-deep);
+      margin-bottom: 10px;
+    }
+
     .card-preview {
       font-size: 0.94rem;
       color: var(--text-sub);
@@ -732,6 +757,77 @@
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 20px;
+    }
+
+    /* Skills Three-Step Flow */
+    .skill-flow {
+      display: grid;
+      gap: 10px;
+    }
+
+    .step-card {
+      position: relative;
+      background-color: var(--cream-card);
+      border: 1px solid var(--border-line);
+      border-radius: var(--radius-md);
+      padding: 17px 20px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .step-card::after {
+      content: "";
+      position: absolute;
+      left: 32px;
+      bottom: -11px;
+      width: 2px;
+      height: 11px;
+      background-color: var(--border-line);
+    }
+
+    .step-card:last-child::after {
+      display: none;
+    }
+
+    .step-top {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 7px;
+    }
+
+    .step-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 26px;
+      height: 26px;
+      border-radius: 999px;
+      background-color: var(--navy-deep);
+      color: var(--cream-card);
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      flex-shrink: 0;
+    }
+
+    .step-name {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      color: var(--navy-muted);
+    }
+
+    .step-title {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--navy-deep);
+      margin-bottom: 3px;
+    }
+
+    .step-desc {
+      font-size: 0.86rem;
+      color: var(--text-sub);
+      line-height: 1.55;
     }
 
     .info-block-label {
@@ -791,6 +887,35 @@
       align-items: center;
       justify-content: space-between;
       gap: 18px;
+    }
+
+    .contact-note {
+      background-color: var(--cream-card);
+      border: 1px solid var(--border-line);
+      border-left: 3px solid var(--navy-deep);
+      border-radius: var(--radius-md);
+      padding: 22px 26px;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 16px;
+    }
+
+    .contact-note-label {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      color: var(--navy-muted);
+      margin-bottom: 6px;
+    }
+
+    .contact-note p {
+      font-size: 0.98rem;
+      color: var(--text-sub);
+      line-height: 1.7;
+    }
+
+    .contact-note strong {
+      color: var(--navy-deep);
     }
 
     .contact-email-row {
@@ -946,6 +1071,10 @@
         text-align: left;
         align-items: flex-start;
       }
+
+      .hero-facts {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
     }
 
     @media (max-width: 640px) {
@@ -995,6 +1124,10 @@
       .about-meta-grid {
         grid-template-columns: 1fr;
         gap: 16px;
+      }
+
+      .contact-note {
+        padding: 20px;
       }
 
       .activity-logo {
@@ -1068,13 +1201,27 @@
             </div>
           </div>
 
+          <div class="hero-facts" aria-label="핵심 요약">
+            <div class="hero-fact">
+              <span class="hero-fact-label">EDUCATION</span>
+              <span class="hero-fact-value">가톨릭대 회계학과</span>
+            </div>
+            <div class="hero-fact">
+              <span class="hero-fact-label">TARGET</span>
+              <span class="hero-fact-value">목표 직무 · 회계사</span>
+            </div>
+            <div class="hero-fact">
+              <span class="hero-fact-label">ACTIVITY</span>
+              <span class="hero-fact-value">응원단 화랑 훈련부장 (2023~2025)</span>
+            </div>
+            <div class="hero-fact">
+              <span class="hero-fact-label">TOOLS</span>
+              <span class="hero-fact-value">Python · SQL 실습</span>
+            </div>
+          </div>
+
           <div class="hero-body-row">
             <div class="hero-left">
-              <div class="hero-skill-pills">
-                <span class="hero-skill-pill">ACCOUNTING</span>
-                <span class="hero-skill-pill">PYTHON</span>
-                <span class="hero-skill-pill">SQL</span>
-              </div>
               <div class="hero-career-list">
                 <a href="#projects" class="hero-career-item">
                   <div>
@@ -1310,6 +1457,7 @@
               </div>
               <span class="project-code">PROJECT 01</span>
               <h3 class="card-title">합병 주석사례 조사</h3>
+              <p class="card-question">“합병의 회계적 실체는 주석 어디에 드러날까?”</p>
               <p class="card-subtitle">주제: 합병 사례의 사업결합 회계처리 분석</p>
               <p class="card-preview">
                 기업 간 합병 발생 시 사업결합 회계처리가 취득자의 연결재무제표 주석에 어떻게 반영되는지 실제 공시자료를 통해 분석했습니다.
@@ -1391,6 +1539,7 @@
               </div>
               <span class="project-code">PROJECT 02</span>
               <h3 class="card-title">경영정보론 수업 조별 발표</h3>
+              <p class="card-question">“블록체인은 기업 현장에 어떻게 쓰일까?”</p>
               <p class="card-subtitle">주제: 블록체인 기술의 기업 활용 사례 분석</p>
               <p class="card-preview">
                 블록체인 기술이 실제 기업의 경영 활동에서 어떤 방식으로 활용되는지 이해하기 위해 사례를 조사하고 발표를 진행했습니다.
@@ -1431,49 +1580,31 @@
               <h2 class="section-title">역량</h2>
             </div>
           </div>
-          <div class="card">
-            <div>
-              <div class="card-illustration">
-                <svg viewBox="0 0 320 130" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="데이터 분석 화면과 그래프 무채색 일러스트">
-                  <!-- Dashboard Frame -->
-                  <rect x="24" y="14" width="272" height="102" rx="8" fill="#25272D"/>
-                  <rect x="24" y="14" width="272" height="20" rx="8" fill="#353840"/>
-                  <circle cx="38" cy="24" r="3" fill="#7D828C"/>
-                  <circle cx="48" cy="24" r="3" fill="#9FA3AC"/>
-                  <circle cx="58" cy="24" r="3" fill="#C4C7CE"/>
-                  <rect x="74" y="21" width="76" height="6" rx="3" fill="#4E525C"/>
-
-                  <!-- Left Panel: Code / Query Lines -->
-                  <rect x="36" y="44" width="96" height="60" rx="5" fill="#30333B"/>
-                  <rect x="44" y="53" width="38" height="4" rx="2" fill="#D5D8DD"/>
-                  <rect x="44" y="63" width="68" height="4" rx="2" fill="#8C9099"/>
-                  <rect x="44" y="73" width="54" height="4" rx="2" fill="#8C9099"/>
-                  <rect x="44" y="83" width="74" height="4" rx="2" fill="#6F747E"/>
-                  <rect x="44" y="93" width="44" height="4" rx="2" fill="#A6AAB2"/>
-
-                  <!-- Right Panel: Bar + Line Chart -->
-                  <rect x="142" y="44" width="142" height="60" rx="5" fill="#FFFFFF"/>
-                  <line x1="154" y1="92" x2="272" y2="92" stroke="#D5D8DD" stroke-width="1.5"/>
-                  <rect x="160" y="74" width="14" height="18" rx="2" fill="#C4C7CE"/>
-                  <rect x="182" y="66" width="14" height="26" rx="2" fill="#9FA3AC"/>
-                  <rect x="204" y="58" width="14" height="34" rx="2" fill="#6F747E"/>
-                  <rect x="226" y="64" width="14" height="28" rx="2" fill="#9FA3AC"/>
-                  <rect x="248" y="52" width="14" height="40" rx="2" fill="#2A2D34"/>
-                  <polyline points="167,70 189,61 211,54 233,59 255,48" stroke="#25272D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                  <circle cx="211" cy="54" r="2.8" fill="#25272D"/>
-                  <circle cx="255" cy="48" r="2.8" fill="#25272D"/>
-                </svg>
+          <div class="skill-flow">
+            <article class="step-card">
+              <div class="step-top">
+                <span class="step-num">01</span>
+                <span class="step-name">PREPARE</span>
               </div>
-              <span class="info-block-label">교과 실습 경험</span>
-              <h3 class="card-title">재무빅데이터애널리틱스</h3>
-              <p class="card-preview">
-                회계 과목인 재무빅데이터애널리틱스에서 Python과 SQL을 실습하며 데이터 기반 분석 기초를 다졌습니다.
-              </p>
-              <div class="tag-row">
-                <span class="tag">Python</span>
-                <span class="tag">SQL</span>
+              <h3 class="step-title">데이터 정리</h3>
+              <p class="step-desc">재무빅데이터애널리틱스에서 Python과 SQL을 실습하며 재무 데이터를 정리하고 다루는 기초를 다졌습니다.</p>
+            </article>
+            <article class="step-card">
+              <div class="step-top">
+                <span class="step-num">02</span>
+                <span class="step-name">ANALYZE</span>
               </div>
-            </div>
+              <h3 class="step-title">근거 분석</h3>
+              <p class="step-desc">합병 사례에서 취득자의 연결재무제표 주석과 기업 사례를 직접 검토하며 회계처리의 근거를 확인했습니다.</p>
+            </article>
+            <article class="step-card">
+              <div class="step-top">
+                <span class="step-num">03</span>
+                <span class="step-name">COMMUNICATE</span>
+              </div>
+              <h3 class="step-title">설명과 전달</h3>
+              <p class="step-desc">조사한 내용을 조별 발표로 정리해 전달했고, 화랑 훈련부장으로서 팀을 이끄는 경험을 쌓았습니다.</p>
+            </article>
           </div>
         </div>
 
@@ -1511,6 +1642,13 @@
             <span class="section-kicker">05 / CONTACT</span>
             <h2 class="section-title">연락처</h2>
           </div>
+        </div>
+
+        <div class="contact-note">
+          <span class="contact-note-label">다짐</span>
+          <p>
+            회계는 기업의 숫자 뒤에 있는 맥락과 신뢰를 함께 읽는 일이라고 생각합니다. 아직 배우는 단계이지만, 주석 한 줄과 사례 하나를 정확히 확인하는 습관을 쌓아 가고 있습니다. <strong>근거를 바탕으로 정확하게 설명하고, 그 신뢰를 오래 지키는 회계사가 되겠습니다.</strong>
+          </p>
         </div>
 
         <div class="contact-card">
