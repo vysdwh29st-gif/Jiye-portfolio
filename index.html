@@ -1081,16 +1081,35 @@
       }
 
       .hero-header-row {
-        gap: 20px;
+        display: contents;
+      }
+
+      .hero-intro-col {
+        order: 1;
+      }
+
+      .hero-facts {
+        order: 2;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        border-top: 1px solid rgba(255, 253, 248, 0.14);
+        padding-top: 16px;
+      }
+
+      .hero-brand-col {
+        order: 3;
+      }
+
+      .hero-body-row {
+        order: 4;
+      }
+
+      .hero-card {
+        gap: 22px;
       }
 
       .hero-brand-col {
         text-align: left;
         align-items: flex-start;
-      }
-
-      .hero-facts {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
       }
     }
 
