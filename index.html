@@ -2133,12 +2133,12 @@
           personalSignature.classList.add("is-writing");
           let signatureDelay = 160;
           signatureStrokes.forEach(function (path, index) {
-            const strokeDuration = Math.max(130, signatureLengths[index] / 1.7);
+            const strokeDuration = Math.max(150, signatureLengths[index] / 1.35);
             signatureAnimations.push(path.animate(
               [{ strokeDashoffset: signatureLengths[index] }, { strokeDashoffset: 0 }],
               { delay: signatureDelay, duration: strokeDuration, easing: "linear", fill: "forwards" }
             ));
-            signatureDelay += strokeDuration + 26;
+            signatureDelay += strokeDuration + 28;
           });
           Promise.all(signatureAnimations.map(function (animation) { return animation.finished; })).then(function () {
             signatureComplete();
