@@ -2135,7 +2135,7 @@
           personalSignature.classList.add("is-writing");
           let signatureDelay = 160;
           signatureStrokes.forEach(function (path, index) {
-            const strokeDuration = Math.max(150, signatureLengths[index] / 1.35);
+            const strokeDuration = Math.max(600, signatureLengths[index] / 0.3);
             signatureAnimations.push(path.animate(
               [{ strokeDashoffset: signatureLengths[index] }, { strokeDashoffset: 0 }],
               { delay: signatureDelay, duration: strokeDuration, easing: "linear", fill: "forwards" }
