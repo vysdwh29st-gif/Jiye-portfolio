@@ -2119,6 +2119,7 @@
             path.style.strokeDashoffset = "0";
           });
           personalSignature.classList.remove("is-writing");
+          personalSignature.dataset.writing = "complete";
         }
 
         function signatureWrite() {
@@ -2126,6 +2127,7 @@
           signatureLastStart = performance.now();
           if (!signaturePlayable()) {
             signatureComplete();
+            personalSignature.dataset.writing = "skipped";
             return;
           }
           signatureComplete();
@@ -2140,6 +2142,7 @@
             ));
             signatureDelay += strokeDuration + 28;
           });
+          personalSignature.dataset.writing = "playing";
           Promise.all(signatureAnimations.map(function (animation) { return animation.finished; })).then(function () {
             signatureComplete();
           }).catch(function () {});
